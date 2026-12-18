@@ -1,0 +1,1 @@
+This path is incorrect for the provided context. The LSM Engine project is in Python and does not use a 'src/main' directory structure. The correct entry points for Python projects are typically within the 'lsm_engine' package or in the 'tests' directory.

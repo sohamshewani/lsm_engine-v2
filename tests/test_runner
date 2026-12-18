@@ -1,0 +1,27 @@
+import unittest
+
+from lsm_engine.storage import Storage
+from lsm_engine.wal import WriteAheadLog
+from lsm_engine.bloom_filter import BloomFilter
+from lsm_engine.config import Config
+
+
+class TestRunner(unittest.TestCase):
+    def test_storage(self):
+        storage = Storage()
+        self.assertIsNotNone(storage)
+
+    def test_wal(self):
+        wal = WriteAheadLog()
+        self.assertIsNotNone(wal)
+
+    def test_bloom_filter(self):
+        bloom_filter = BloomFilter()
+        self.assertIsNotNone(bloom_filter)
+
+    def test_config(self):
+        config = Config()
+        self.assertIsNotNone(config)
+
+if __name__ == '__main__':
+    unittest.main()
